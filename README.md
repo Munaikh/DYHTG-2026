@@ -1,10 +1,21 @@
 # Algorithm Arena · DYHTG 2026
 
-[Hackathon demo guide and validation](docs/HACKATHON_DEMO.md) · [Plot Twist Duel backend](docs/DUEL.md)
+Predict the next move in a graph search, challenge a friend when the network
+changes, and replay walking routes across the University of Glasgow's
+Gilmorehill campus. Algorithm Arena is a SwiftUI hackathon app for iPhone and
+iPad running iOS 17 or later.
 
-A native SwiftUI app for learning BFS, DFS, Dijkstra, A*, and Greedy by making predictions, competing
-with a friend, and watching searches unfold. Targets **iOS 17+** on iPhone and
-iPad, using **Swift 6** and the Supabase Swift SDK.
+| Learn | Play | Visualize |
+| --- | --- | --- |
+| <a href="docs/media/learn.jpg"><img src="docs/media/learn.jpg" width="216" alt="Learn dashboard with the next lesson, practice puzzles, and XP progress"></a> | <a href="docs/media/play.jpg"><img src="docs/media/play.jpg" width="216" alt="Play tab with the Plot Twist Duel setup and Dijkstra selected"></a> | <a href="docs/media/campus-replay.jpg"><img src="docs/media/campus-replay.jpg" width="216" alt="Campus map with a Dijkstra replay between the James McCune Smith Learning Hub and the University Library"></a> |
+| Work through guided lessons and puzzles across five algorithms. | Make predictions in a three-round duel and adapt when a bridge closes. | Step through Dijkstra or A* on the campus walking network. |
+
+Screenshots from an iPhone 18 Pro simulator.
+
+[Hackathon demo guide](docs/HACKATHON_DEMO.md) · [Multiplayer rules and backend](docs/DUEL.md)
+
+<details>
+<summary>Learning, multiplayer and campus map details</summary>
 
 ## Three ways to explore
 
@@ -41,6 +52,8 @@ Equipped titles and beginner-tip preferences save immediately.
 Titles and learning XP do not affect competitive scores. See the
 [gamified learning integration notes](GAME_EXPERIENCE_IMPLEMENTATION.md) for
 scope, persistence, and the features selected from PR #31.
+
+</details>
 
 ## Run the app
 
